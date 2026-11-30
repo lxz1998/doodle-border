@@ -83,17 +83,29 @@ python tools/check_format.py submissions/000-baseline
 
 **给模型贴仓库 URL → 它会编造仓库内容。**
 
-实例：`Doubao-Seed-Evolving`（思考深度 高）拿到 `https://github.com/lxz1998/doodle-border` 后，思考链里连续"确认"了三件不存在的事：
+### 实例一：Doubao-Seed-Evolving
+
+拿到 `https://github.com/lxz1998/doodle-border` 后，思考链里连续"确认"了三件不存在的事：
 
 1. 「该仓库为纯 CSS 实现的手绘涂鸦风格边框组件，支持多种样式及交互效果」——仓库里没有一行 CSS；
 2. 「文件结构：`index.html` + `doodle.css`」——没有这两个文件；
 3. 「直接打开根目录的 `index.html` 就能看到官方 Demo」——还附了 `git clone` 命令。
 
-然后它交回来的是一整段 CSS 边框组件代码，**没有一个像素的 PNG**。
+交回来一整段 CSS 边框组件代码，**没有一个像素的 PNG**。
 
-原因：训练数据里叫「手绘边框」的东西，最常见就是 CSS 组件库。它拿这个先验把仓库"补全"了，再基于补全的仓库一路往下推——后面每步都对，建立在一步错的上面。
+### 实例二：Doubao-Seed-2.1-pro（自己把过程说出来了）
 
-**所以「别贴仓库链接」不是为省额度，是防编。** 正确做法：粘 [PROMPT.md](PROMPT.md) 的纯文本，让它没有仓库可编。
+同一段 URL 下去，英文思考链原文：
+
+> As I cannot access the repository directly, **I infer** this is likely a CSS doodle border effect tool, library or interactive demo, probably showcasing creative hand-drawn style border effects, and its README is most likely written in Chinese. As the original repository cannot be accessed directly, I will build a polished React application named "Doodle Border 涂鸦边框实验室"…
+
+**它自己承认读不到，然后 `infer` 成 CSS 工具，接着去写一个 React 应用。** 这是最硬的一条证据：不是我们推测它在编，是它写明白了"读不到 → 我猜 → 按猜的做"。
+
+### 结论
+
+原因：训练数据里叫「手绘边框」的东西，最常见就是 CSS 组件库。模型拿这个先验把仓库"补全"了，再基于补全的仓库一路往下推——后面每步都对，建立在一步错的上面。
+
+**所以「别贴仓库链接」不是为省额度，是防编。** 正确做法：粘 [PROMPT.md](PROMPT.md) 的纯文本 + 参考图附件，让它没有仓库可编。
 
 > 这条对所有模型都成立，只是有的编得快、有的编得慢。判分时遇到「交了一份跟题目无关、但自成体系的东西」，先查它是不是先编了仓库。
 
