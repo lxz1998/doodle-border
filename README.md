@@ -64,7 +64,7 @@ python tools/check_format.py submissions/000-baseline
 
 ## 已提交
 
-**到目前为止 4 版，0 次通过。**
+**到目前为止 5 版，0 次通过。**
 
 | # | 方法 | 结论 | 备注 |
 |---|---|---|---|
@@ -72,6 +72,7 @@ python tools/check_format.py submissions/000-baseline
 | [001](submissions/001-pocket-sky/) | 60 多段不等宽三次贝塞尔 + 沿弧长变宽的圆笔尖 + 五角星/四角闪光 | 待判 | 云朵边成立、线条有沿弧长的粗细起伏；缺断笔 |
 | [002](submissions/002-pocket-sky-cat/) | 在 001 上加猫（第二轮） | 待判 | 猫画成方块脸：无圆头、无大耳、无胡须、无身体 |
 | [003](submissions/003-pocket-sky/) | 只改断笔：轮廓拆 12 段、段间留 1–2px、圆头收笔；猫去掉 | 待判 | 断笔做出来了；起伏仍偏均匀、缝隙节奏偏机械，判分人评「初具雏形」 |
+| [004](submissions/004-doubao-seed-evolving/) | Pillow 逐边二次贝塞尔 + 2× 超采样 + 线宽/断笔随机 | 待判 | 技术栈最完整，但**鼓包小一个量级**（宽 23–28 vs 参考 90、拱高 3–4 vs 10+），云朵退化成抖动的直线 |
 
 ## 已知失效模式（2026-11-30 起记）
 

@@ -1,0 +1,16 @@
+{
+  "id": "004",
+  "method": "Pillow + 二次贝塞尔逐边生成鼓包，2 倍超采样后 LANCZOS 降采样；线宽 2/4/6 随机、6% 概率断笔",
+  "model": "Doubao-Seed-Evolving",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": ["no-code-exec"],
+  "reconstructed": "none",
+  "reconstruction_note": "",
+  "date": "2026-11-30",
+  "wall_time": "unknown（思考链很长，代码一次给出）",
+  "attempts": 1,
+  "self_verdict": "not given",
+  "human_verdict": "pending",
+  "note": "技术栈完整、格式 FORMAT OK，但鼓包参数比参考图小一个量级：宽 23–28px（参考约 90）、拱高 3–4px（参考 10+），云朵退化成一条抖动的直线。见 bump_zoom.png"
+}
