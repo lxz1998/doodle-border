@@ -1,0 +1,16 @@
+{
+  "id": "003",
+  "method": "在 001 基础上把整圈轮廓拆成 12 段、段间留 1–2px 缝、圆头收笔；去掉猫，保留左上五角星与右下四角闪光",
+  "model": "GPT-6.2 ASTRA（High）",
+  "model_claimed": null,
+  "channel": "api",
+  "tools": ["code-exec"],
+  "reconstructed": "none",
+  "reconstruction_note": "",
+  "date": "2026-11-30",
+  "wall_time": "unknown",
+  "attempts": 3,
+  "self_verdict": "not given",
+  "human_verdict": "pending",
+  "note": "判分人：对照参考图还有差距，但初具雏形；断笔已做出来。装饰部分从这一轮起不计入判定（与线条小狗题重叠）。"
+}
