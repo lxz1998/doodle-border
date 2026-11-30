@@ -1,0 +1,16 @@
+{
+  "id": "005",
+  "method": "按参考图改比例（长边 3 个鼓包、拱高 10–14、短边 1 个），其余沿用 004；加了 random.seed(42)",
+  "model": "Doubao-Seed-Evolving",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": ["no-code-exec"],
+  "reconstructed": "none",
+  "reconstruction_note": "",
+  "date": "2026-11-30",
+  "wall_time": "unknown",
+  "attempts": 2,
+  "self_verdict": "not given",
+  "human_verdict": "pending",
+  "note": "长边 3 个鼓包做出来了，比 004 明显进步；但短边鼓包凸出只有 5–7px（二次贝塞尔顶点只到控制点一半），被 4–6px 线宽吃掉，左右两边看起来是直线；四角控制点用 45° 斜向偏移，出现尖刺。"
+}
