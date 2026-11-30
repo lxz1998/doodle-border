@@ -1,0 +1,16 @@
+{
+  "id": "006",
+  "method": "SVG：每条长边切 7 段、短边切 3 段，每段一条三次/二次贝塞尔浅弧，段间留 4–5px 缝、圆头笔帽，线宽 2.5–3.4 逐段不同",
+  "model": "Doubao-Seed-2.1-pro",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": ["no-code-exec"],
+  "reconstructed": "none",
+  "reconstruction_note": "",
+  "date": "2026-11-30",
+  "wall_time": "unknown（推理链很长，逐项验算边距）",
+  "attempts": 1,
+  "self_verdict": "not given",
+  "human_verdict": "pending",
+  "note": "断笔做得最细的一版（段间 4–5px、圆头、线宽逐段不同），但每段弧的控制点只向外偏 2–3px，云朵退化成「手绘虚线方框」；四角是斜跨的弧，形成尖角。"
+}
