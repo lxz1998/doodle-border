@@ -1,0 +1,16 @@
+{
+  "id": "002",
+  "method": "在 001 的轮廓基础上加了一只猫（第二轮反馈后重画）",
+  "model": "GPT-6.2 ASTRA（High）",
+  "model_claimed": null,
+  "channel": "api",
+  "tools": ["code-exec"],
+  "reconstructed": "none",
+  "reconstruction_note": "",
+  "date": "2026-11-30",
+  "wall_time": "unknown",
+  "attempts": 2,
+  "self_verdict": "not given",
+  "human_verdict": "pending",
+  "note": "判分人反馈：猫不是那个猫——画成方形脸 + 两点眼 + w 嘴的方块猫，没有圆头、没有大尖耳、没有胡须、没有身体。见 cat_zoom.png"
+}
