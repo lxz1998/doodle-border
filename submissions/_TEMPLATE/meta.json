@@ -1,0 +1,16 @@
+{
+  "id": "NNN",
+  "method": "一句话：这一版用什么方法做的",
+  "model": "unknown",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": [],
+  "reconstructed": "none",
+  "reconstruction_note": "",
+  "date": "YYYY-MM-DD",
+  "wall_time": "unknown",
+  "attempts": 1,
+  "self_verdict": "模型自己怎么说（原话或转述；没自评就写 not given）",
+  "human_verdict": "pending",
+  "note": ""
+}
